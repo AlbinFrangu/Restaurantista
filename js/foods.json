@@ -1,0 +1,93 @@
+{
+  "categories": {
+    "Breakfast": [
+      {
+"name":"pancakes",
+ "price": 5.0,
+       "image": "img/pancakes.webp",
+       "rating":4.6,
+       "preparationTime": "5-15 mins"
+       },
+       {
+       "name":"Omlette",
+       "price": 5.6,
+       "image": "img/omlette.webp",
+       "rating":4.8,
+       "preparationTime": "5-15 mins"
+       }
+  ],
+
+
+  "Lunch": [
+      
+    {
+       "name":"Margarita",
+       "price": 4.0,
+       "image": "img/pizza.webp",
+       "rating":4.6,
+       "preparationTime": "5-10 mins"
+       },
+       
+       {
+       "name":"Salad",
+       "price": 4.6,
+       "image": "img/salad.webp",
+       "rating":4.8,
+       "preparationTime": "3-5 mins"
+       },
+       {
+       "name":"Burger",
+       "price": 5.0,
+       "image": "img/burger.png",
+       "rating":4.6,
+       "preparationTime": "5-8 mins"
+       },
+       {
+       "name":"Cake",
+       "price": 2.6,
+       "image": "img/cake.webp",
+       "rating":4.8,
+       "preparationTime": "1-4 mins"
+       }
+  ],
+
+
+
+  "Dinner": [
+      {
+"name":"Steak",
+"price": 5.0,
+"image": "img/steak.webp",
+"rating":4.6,
+"preparationTime": "5-15 mins"
+},
+{
+"name":"Fish",
+"price": 5.6,
+"image": "img/fish.webp",
+"rating":4.8,
+"preparationTime": "5-15 mins"
+}
+  ],
+
+
+
+  
+  "Dessert": [
+      {
+"name":"Cake",
+"price": 5.0,
+"image": "img/cake.webp",
+"rating":4.6,
+"preparationTime": "5-15 mins"
+},
+{
+"name":"Ice Cream",
+"price": 5.6,
+"image": "img/icecream.png",
+"rating":4.8,
+"preparationTime": "5-15 mins"
+}
+  ]
+  }
+}

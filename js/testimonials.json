@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Nusret Gokce",
+    "role": "Famous for the unique style.",
+    "image":"img/nusret.png",
+    "text" :"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere
+              eveniet soluta cum exercitationem! Magnam voluptatum asperiores
+              doloribus deleniti, neque est."
+  },
+  {
+    "name": "Massimo Bortura ",
+    "role": "Owner of the restaurant.",
+    "image":"img/massimo bortura.jpg",
+    "text" :"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere
+              eveniet soluta cum exercitationem! Magnam voluptatum asperiores
+              doloribus deleniti, neque est."
+  },
+  {
+    "name": "Burak Ozdemir",
+    "role": "Famous for the unique style.",
+    "image":"img/burak.jpg",
+    "text" :"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere
+              eveniet soluta cum exercitationem! Magnam voluptatum asperiores
+              doloribus deleniti, neque est."
+  },
+  {
+    "name": "Francesco Totti",
+    "role": "Famous for the unique style.",
+    "image":"img/user.png",
+    "text" :"Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere
+              eveniet soluta cum exercitationem! Magnam voluptatum asperiores
+              doloribus deleniti, neque est."
+  },
+]
